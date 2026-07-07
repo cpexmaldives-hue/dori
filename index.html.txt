@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Anniversary ❤️ Wifu</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<div class="hearts"></div>
+
+<audio autoplay loop controls>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<section class="hero">
+
+<h1>Happy Anniversary ❤️</h1>
+
+<h2>My Beautiful Wifu 💖</h2>
+
+<p>
+Every second with you is my favorite memory.
+</p>
+
+<div class="counter">
+
+<h3>We've Been Together For</h3>
+
+<div id="timer"></div>
+
+</div>
+
+</section>
+
+<section class="letter">
+
+<h2>💌 A Letter For You 💌</h2>
+
+<div class="paper">
+
+<p>
+
+My Dearest Wifu,
+
+Happy Anniversary, my love. ❤️
+
+Today reminds me of the most beautiful decision of my life—the day our journey together began on <b>27 July 2023</b>.
+
+Thank you for being with me when I was at my lowest. When everything around me felt dark, you became my light, my comfort, and my safe place. Your love gave me strength when I had none, and your smile made even my hardest days feel easier.
+
+Every laugh, every late-night conversation, every hug, every little moment with you has become a treasure that I will keep forever.
+
+I promise to love you forever, no matter what happens. Through every challenge, every distance, every happiness, and every dream, I will always choose you.
+
+You are my home.
+You are my happiness.
+You are my peace.
+You are my forever.
+
+Thank you for loving me.
+Thank you for believing in me.
+Thank you for being my Wifu.
+
+Happy Anniversary, my love.
+
+Forever Yours ❤️
+
+</p>
+
+</div>
+
+</section>
+
+<section class="gallery">
+
+<h2>📸 Our Beautiful Memories</h2>
+
+<div class="photos">
+
+<img src="photo1.jpg">
+<img src="photo2.jpg">
+<img src="photo3.jpg">
+<img src="photo4.jpg">
+<img src="photo5.jpg">
+
+</div>
+
+</section>
+
+<section class="footer">
+
+<h1>I Love You Forever ❤️</h1>
+
+<p>
+No matter what happens...
+No matter how many years pass...
+
+I will always love you.
+∞
+</p>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
